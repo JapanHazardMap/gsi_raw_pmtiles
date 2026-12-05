@@ -1,0 +1,77 @@
+{
+  "updatedAt": "2026-12-05T04:48:09.094+09:00",
+  "assets": [
+    {
+      "releaseRepo": "gsi_raw_pmtiles",
+      "fileName": "DesignatedEvacuationShelters.pmtiles",
+      "outputPath": "E:\\MyWorkspaces\\pnpmManagedWS\\TopoProject\\Workspace\\publicRepos\\JapanHazardMap\\gsi_raw_pmtiles\\DesignatedEvacuationShelters.pmtiles",
+      "bytes": 218597567,
+      "sizeGiB": 0.204,
+      "overSizeLimit": false,
+      "sourceCount": 1869
+    },
+    {
+      "releaseRepo": "gsi_raw_pmtiles",
+      "fileName": "DesignatedEvacuationShelters_agg.pmtiles",
+      "outputPath": "E:\\MyWorkspaces\\pnpmManagedWS\\TopoProject\\Workspace\\publicRepos\\JapanHazardMap\\gsi_raw_pmtiles\\DesignatedEvacuationShelters_agg.pmtiles",
+      "bytes": 136560580,
+      "sizeGiB": 0.127,
+      "overSizeLimit": false,
+      "sourceCount": 1869
+    },
+    {
+      "releaseRepo": "gsi_raw_pmtiles",
+      "fileName": "DesignatedEvacuationSites.pmtiles",
+      "outputPath": "E:\\MyWorkspaces\\pnpmManagedWS\\TopoProject\\Workspace\\publicRepos\\JapanHazardMap\\gsi_raw_pmtiles\\DesignatedEvacuationSites.pmtiles",
+      "bytes": 276211394,
+      "sizeGiB": 0.257,
+      "overSizeLimit": false,
+      "sourceCount": 1853
+    },
+    {
+      "releaseRepo": "gsi_raw_pmtiles",
+      "fileName": "DesignatedEvacuationSites_agg.pmtiles",
+      "outputPath": "E:\\MyWorkspaces\\pnpmManagedWS\\TopoProject\\Workspace\\publicRepos\\JapanHazardMap\\gsi_raw_pmtiles\\DesignatedEvacuationSites_agg.pmtiles",
+      "bytes": 157439970,
+      "sizeGiB": 0.147,
+      "overSizeLimit": false,
+      "sourceCount": 1853
+    },
+    {
+      "releaseRepo": "gsi_raw_pmtiles",
+      "fileName": "NaturalDisasterMonument.pmtiles",
+      "outputPath": "E:\\MyWorkspaces\\pnpmManagedWS\\TopoProject\\Workspace\\publicRepos\\JapanHazardMap\\gsi_raw_pmtiles\\NaturalDisasterMonument.pmtiles",
+      "bytes": 19672003,
+      "sizeGiB": 0.018,
+      "overSizeLimit": false,
+      "sourceCount": 738
+    },
+    {
+      "releaseRepo": "gsi_raw_pmtiles",
+      "fileName": "NaturalDisasterMonument_agg.pmtiles",
+      "outputPath": "E:\\MyWorkspaces\\pnpmManagedWS\\TopoProject\\Workspace\\publicRepos\\JapanHazardMap\\gsi_raw_pmtiles\\NaturalDisasterMonument_agg.pmtiles",
+      "bytes": 11696106,
+      "sizeGiB": 0.011,
+      "overSizeLimit": false,
+      "sourceCount": 738
+    },
+    {
+      "releaseRepo": "gsi_raw_pmtiles",
+      "fileName": "VolcanicEvacuationRelatedFacilities.pmtiles",
+      "outputPath": "E:\\MyWorkspaces\\pnpmManagedWS\\TopoProject\\Workspace\\publicRepos\\JapanHazardMap\\gsi_raw_pmtiles\\VolcanicEvacuationRelatedFacilities.pmtiles",
+      "bytes": 9165456,
+      "sizeGiB": 0.009,
+      "overSizeLimit": false,
+      "sourceCount": 197
+    },
+    {
+      "releaseRepo": "gsi_raw_pmtiles",
+      "fileName": "VolcanicEvacuationRelatedFacilities_agg.pmtiles",
+      "outputPath": "E:\\MyWorkspaces\\pnpmManagedWS\\TopoProject\\Workspace\\publicRepos\\JapanHazardMap\\gsi_raw_pmtiles\\VolcanicEvacuationRelatedFacilities_agg.pmtiles",
+      "bytes": 8545193,
+      "sizeGiB": 0.008,
+      "overSizeLimit": false,
+      "sourceCount": 197
+    }
+  ]
+}

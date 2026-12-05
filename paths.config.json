@@ -1,84 +1,56 @@
 {
-  "history": [
-    {
-      "timestamp": "2026-11-21T11:23:48.354+09:00",
-      "bytes": 368945947
-    }
-  ],
+  "config": {
+    "excludeMergePMTiles": false,
+    "excludePublicRepo": false,
+    "excludeGitHubReleases": false,
+    "excludeCatalogJson": false,
+    "excludeViewerData": false,
+    "excludeGitManagement": true
+  },
+  "history": [],
   "history_limit": 10,
   "over1GB": false,
   "region_blocks": {
-    "hokkaido_tohoku": [
-      "01",
-      "02",
-      "03",
-      "04",
-      "05",
-      "06",
-      "07"
-    ],
-    "touhou": [
-      "08",
-      "09",
-      "10",
-      "11",
-      "12",
-      "13",
-      "14",
-      "15",
-      "22"
-    ],
-    "chuuhou": [
-      "16",
-      "17",
-      "18",
-      "19",
-      "20",
-      "21",
-      "23",
-      "24",
-      "25",
-      "26",
-      "27",
-      "28",
-      "29",
-      "30",
-      "31",
-      "32",
-      "33",
-      "34",
-      "35"
-    ],
-    "shikoku_kyushu": [
-      "36",
-      "37",
-      "38",
-      "39",
-      "40",
-      "41",
-      "42",
-      "43",
-      "44",
-      "45",
-      "46",
-      "47"
-    ]
+    "hokkaido": ["01"],
+    "tohoku": ["02", "03", "04", "05", "06", "07"],
+    "kanto": ["08", "09", "10", "11", "12", "13", "14"],
+    "chubu": ["15", "16", "17", "18", "19", "20", "21", "22", "23", "24"],
+    "kansai": ["25", "26", "27", "28", "29", "30"],
+    "chugoku": ["31", "32", "33", "34", "35"],
+    "shikoku": ["36", "37", "38", "39"],
+    "kyushu": ["40", "41", "42", "43", "44", "45", "46", "47"]
   },
   "paths": {
-    "hokkaido_tohoku": {
-      "relPath": "../gsi_raw_pmtiles_hokkaido_tohoku",
+    "hokkaido": {
+      "relPath": "../gsi_raw_pmtiles_hokkaido",
       "bytes": null
     },
-    "touhou": {
-      "relPath": "../gsi_raw_pmtiles_touhou",
+    "tohoku": {
+      "relPath": "../gsi_raw_pmtiles_tohoku",
       "bytes": null
     },
-    "chuuhou": {
-      "relPath": "../gsi_raw_pmtiles_chuuhou",
+    "kanto": {
+      "relPath": "../gsi_raw_pmtiles_kanto",
       "bytes": null
     },
-    "shikoku_kyushu": {
-      "relPath": "../gsi_raw_pmtiles_shikoku_kyushu",
+    "chubu": {
+      "relPath": "../gsi_raw_pmtiles_chubu",
+      "bytes": null
+    },
+    "kansai": {
+      "relPath": "../gsi_raw_pmtiles_kansai",
+      "bytes": null
+    },
+    "chugoku": {
+      "relPath": "../gsi_raw_pmtiles_chugoku",
+      "bytes": null
+    },
+    "shikoku": {
+      "relPath": "../gsi_raw_pmtiles_shikoku",
+      "bytes": null
+    },
+    "kyushu": {
+      "relPath": "../gsi_raw_pmtiles_kyushu",
       "bytes": null
     }
   },
