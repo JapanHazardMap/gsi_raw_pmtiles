@@ -1,0 +1,69 @@
+{
+  "updatedAt": "2026-12-05T13:01:03.454+09:00",
+  "releases": {
+    "DesignatedEvacuationShelters.pmtiles": {
+      "fileName": "DesignatedEvacuationShelters.pmtiles",
+      "url": "https://github.com/JapanHazardMap/gsi_raw_pmtiles/releases/download/latest/DesignatedEvacuationShelters.pmtiles",
+      "tag": "latest",
+      "bytes": 218597567,
+      "sizeGiB": 0.204,
+      "uploadedAt": "2026-12-05T12:59:56.430+09:00"
+    },
+    "DesignatedEvacuationShelters_agg.pmtiles": {
+      "fileName": "DesignatedEvacuationShelters_agg.pmtiles",
+      "url": "https://github.com/JapanHazardMap/gsi_raw_pmtiles/releases/download/latest/DesignatedEvacuationShelters_agg.pmtiles",
+      "tag": "latest",
+      "bytes": 136560580,
+      "sizeGiB": 0.127,
+      "uploadedAt": "2026-12-05T13:00:09.689+09:00"
+    },
+    "DesignatedEvacuationSites.pmtiles": {
+      "fileName": "DesignatedEvacuationSites.pmtiles",
+      "url": "https://github.com/JapanHazardMap/gsi_raw_pmtiles/releases/download/latest/DesignatedEvacuationSites.pmtiles",
+      "tag": "latest",
+      "bytes": 276211394,
+      "sizeGiB": 0.257,
+      "uploadedAt": "2026-12-05T13:00:30.468+09:00"
+    },
+    "DesignatedEvacuationSites_agg.pmtiles": {
+      "fileName": "DesignatedEvacuationSites_agg.pmtiles",
+      "url": "https://github.com/JapanHazardMap/gsi_raw_pmtiles/releases/download/latest/DesignatedEvacuationSites_agg.pmtiles",
+      "tag": "latest",
+      "bytes": 157439970,
+      "sizeGiB": 0.147,
+      "uploadedAt": "2026-12-05T13:00:44.342+09:00"
+    },
+    "NaturalDisasterMonument.pmtiles": {
+      "fileName": "NaturalDisasterMonument.pmtiles",
+      "url": "https://github.com/JapanHazardMap/gsi_raw_pmtiles/releases/download/latest/NaturalDisasterMonument.pmtiles",
+      "tag": "latest",
+      "bytes": 19672003,
+      "sizeGiB": 0.018,
+      "uploadedAt": "2026-12-05T13:00:49.350+09:00"
+    },
+    "NaturalDisasterMonument_agg.pmtiles": {
+      "fileName": "NaturalDisasterMonument_agg.pmtiles",
+      "url": "https://github.com/JapanHazardMap/gsi_raw_pmtiles/releases/download/latest/NaturalDisasterMonument_agg.pmtiles",
+      "tag": "latest",
+      "bytes": 11696106,
+      "sizeGiB": 0.011,
+      "uploadedAt": "2026-12-05T13:00:53.699+09:00"
+    },
+    "VolcanicEvacuationRelatedFacilities.pmtiles": {
+      "fileName": "VolcanicEvacuationRelatedFacilities.pmtiles",
+      "url": "https://github.com/JapanHazardMap/gsi_raw_pmtiles/releases/download/latest/VolcanicEvacuationRelatedFacilities.pmtiles",
+      "tag": "latest",
+      "bytes": 9165456,
+      "sizeGiB": 0.009,
+      "uploadedAt": "2026-12-05T13:00:58.641+09:00"
+    },
+    "VolcanicEvacuationRelatedFacilities_agg.pmtiles": {
+      "fileName": "VolcanicEvacuationRelatedFacilities_agg.pmtiles",
+      "url": "https://github.com/JapanHazardMap/gsi_raw_pmtiles/releases/download/latest/VolcanicEvacuationRelatedFacilities_agg.pmtiles",
+      "tag": "latest",
+      "bytes": 8545193,
+      "sizeGiB": 0.008,
+      "uploadedAt": "2026-12-05T13:01:03.454+09:00"
+    }
+  }
+}
