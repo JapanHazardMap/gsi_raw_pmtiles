@@ -1,0 +1,57 @@
+{
+  "config": {
+    "excludeMergePMTiles": false,
+    "excludePublicRepo": false,
+    "excludeGitHubReleases": false,
+    "excludeCatalogJson": false,
+    "excludeViewerData": false,
+    "excludeGitManagement": false
+  },
+  "history": [
+    {
+      "timestamp": "2026-12-11T02:00:30.662+09:00",
+      "bytes": 67425392
+    },
+    {
+      "timestamp": "2026-12-11T03:12:59.877+09:00",
+      "bytes": 66271989
+    },
+    {
+      "timestamp": "2026-12-11T03:13:49.616+09:00",
+      "bytes": 66271989
+    },
+    {
+      "timestamp": "2026-12-11T03:29:34.252+09:00",
+      "bytes": 66271989
+    },
+    {
+      "timestamp": "2026-12-11T03:44:31.327+09:00",
+      "bytes": 66271989
+    },
+    {
+      "timestamp": "2026-12-11T03:51:57.440+09:00",
+      "bytes": 66271989
+    },
+    {
+      "timestamp": "2026-12-11T04:15:49.537+09:00",
+      "bytes": 66271989
+    },
+    {
+      "timestamp": "2026-12-11T05:16:56.065+09:00",
+      "bytes": 66271989
+    }
+  ],
+  "history_limit": 10,
+  "over1GB": false,
+  "splitTier": "national",
+  "region_blocks": {},
+  "paths": {},
+  "JsonInformation": {
+    "fileName": "paths.config.json",
+    "FullPath": "E:\\MyWorkspaces\\pnpmManagedWS\\TopoProject\\Workspace\\publicRepos\\JapanHazardMap\\gsi_raw_pmtiles\\paths.config.json"
+  },
+  "pagedDatasets": {
+    "DesignatedEvacuationSites": "gsi_raw_pmtiles_p1",
+    "DesignatedEvacuationShelters": "gsi_raw_pmtiles_p2"
+  }
+}
